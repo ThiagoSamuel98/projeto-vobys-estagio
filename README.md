@@ -101,7 +101,12 @@ Esse comando garante que apenas **um registro único por país** seja mantido no
 
 ##  Etapa de Deploy
 
-Conforme permitido no enunciado do teste, a aplicação pode ser apresentada **rodando localmente no computador**. Caso necessário, o projeto pode ser adaptado para execução em plataformas gratuitas de deploy.
+Este projeto foi versionado e disponibilizado no GitHub como forma de deploy,
+permitindo que qualquer pessoa possa acessar o código e executá-lo localmente.
+Por se tratar de um script de coleta e persistência de dados (e não uma API web),
+a aplicação foi pensada para execução direta via terminal.
+O projeto também pode ser executado em ambientes de nuvem que suportem Python,
+como o Render, apenas para fins de demonstração técnica.
 
 ---
 
